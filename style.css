@@ -1,0 +1,76 @@
+/* Zaroori CSS Reset/Base */
+body {
+    font-family: Arial, sans-serif; /* Heer Pret ke font jaisa font use karein */
+    color: #333;
+}
+
+/* 1. Header/Navbar Styling */
+.custom-navbar {
+    border-bottom: 1px solid #eee;
+    background-color: #fff !important; /* White background */
+}
+.custom-logo {
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #000 !important;
+}
+.custom-nav-links .nav-link {
+    color: #000;
+    font-weight: 500;
+    margin: 0 15px;
+    padding: 15px 0; /* Padding badhaya for height */
+    text-transform: uppercase;
+}
+.custom-icons .nav-link i {
+    font-size: 1.2rem;
+    color: #000;
+}
+
+/* 2. Featured Category Blocks */
+.category-block {
+    overflow: hidden;
+    height: 400px; /* Ek fixed height set karein */
+}
+.category-block img {
+    transition: transform 0.5s ease;
+    filter: brightness(0.8); /* Image ko thoda dark rakhega */
+    height: 100%;
+}
+.category-block:hover img {
+    transform: scale(1.05); /* Hover effect */
+}
+.overlay-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    width: 100%;
+}
+.overlay-text h3 {
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+/* 3. Product Card Styling */
+.product-card img {
+    height: 350px; /* Product image ki height set karein */
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+.product-card .card-title {
+    font-size: 1rem;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+/* 4. Footer Links */
+footer a {
+    color: #6c757d;
+    text-decoration: none;
+    line-height: 2;
+}
+footer a:hover {
+    color: #000;
+}
